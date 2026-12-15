@@ -1,0 +1,2 @@
+
+<?php echo $__env->make('errors.layout', ['code' => '429', 'title' => 'Terlalu banyak permintaan', 'message' => 'Anda mengirim terlalu banyak permintaan dalam waktu singkat. Tunggu sekitar satu menit lalu coba lagi.'], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH D:\Downloads\mini-crm-login-ui-updated-v2\mini-crm-login-ui-updated\resources\views\errors/429.blade.php ENDPATH**/ ?>

@@ -1,0 +1,1 @@
+@extends('errors.layout', ['code' => '429', 'title' => 'Terlalu banyak permintaan', 'message' => 'Anda mengirim terlalu banyak permintaan dalam waktu singkat. Tunggu sekitar satu menit lalu coba lagi.'])

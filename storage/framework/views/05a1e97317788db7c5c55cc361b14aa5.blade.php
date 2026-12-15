@@ -1,0 +1,1 @@
+<x-row-actions :show="'/s'" :edit="'/e'" :destroy="'/d'" :model="$m" />

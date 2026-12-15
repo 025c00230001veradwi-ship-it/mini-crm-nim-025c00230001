@@ -1,0 +1,2 @@
+
+<?php echo $__env->make('errors.layout', ['code' => '403', 'title' => 'Akses ditolak', 'message' => 'Anda tidak memiliki izin untuk membuka halaman ini.'], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH D:\Downloads\mini-crm-login-ui-updated-v2\mini-crm-login-ui-updated\resources\views\errors/403.blade.php ENDPATH**/ ?>

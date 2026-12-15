@@ -1,0 +1,2 @@
+
+<?php echo $__env->make('errors.layout', ['code' => '404', 'title' => 'Halaman tidak ditemukan', 'message' => 'Alamat yang Anda buka tidak ada atau sudah dipindahkan.'], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH D:\Downloads\mini-crm-login-ui-updated-v2\mini-crm-login-ui-updated\resources\views\errors/404.blade.php ENDPATH**/ ?>
